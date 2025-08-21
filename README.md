@@ -3,10 +3,10 @@ import schedule
 import time
 from datetime import datetime
 
-BOT_TOKEN = "YOUR_BOT_TOKEN"  # yaha apna BotFather ka token daalo
-CHANNEL_ID = "@your_channel_username"  # apne channel ka username ya chat id
+BOT_TOKEN = "7331371129:AAGosM_kufD7pQkD1aE5XxRSVQwNGkfedQM"  # yaha apna BotFather ka token daalo
+CHANNEL_ID = "[@your_channel_username](https://t.me/NumberSureshotsWingo)"  # apne channel ka username ya chat id
 
-bot = telebot.TeleBot(BOT_TOKEN)
+bot = telebot.TeleBot(7331371129:AAGosM_kufD7pQkD1aE5XxRSVQwNGkfedQM
 
 # Prediction cycle
 colors = ["🔴 RED", "🟢 GREEN", "🔴 RED", "🟢 GREEN", "🟣 VIOLET"]
